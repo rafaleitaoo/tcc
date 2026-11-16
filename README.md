@@ -17,25 +17,22 @@ Implementação e aplicação do Algoritmo Contexto a cada grupo geográfico, e 
 ### `02-lstm-vs-arvore/`
 Comparação entre a LSTM e o Algoritmo Contexto, com o mesmo `k = d` (janela da LSTM = profundidade máxima da árvore) em cada rodada, para que nenhum dos dois métodos tenha acesso a mais informação que o outro.
 
-- `funcoes_base.R` — funções compartilhadas pelos scripts de comparação (leitura de FASTA, codificação, etc.).
+- `funcoes_base.R` — funções compartilhadas pelos scripts de comparação, como leitura de FASTA, codificação, etc.
 - `lstm_dna_exploratorio.R` — primeira implementação da LSTM para prever a próxima base do DNA.
-- `comparacao_final_brasil.R`, `comparacao_final_europa.R`, `comparacao_final_franca.R` — comparação LSTM x Árvore de Contexto, por grupo geográfico.
-- `comparacao_final_geral.R` — comparação geral (Brasil + Europa, agrupados), sem distinção geográfica.
+- `comparacao_final_brasil.R`, `comparacao_final_europa.R`, `comparacao_final_franca.R` — comparação LSTM x Árvore de Contexto, por grupo geográfico. (Teste)
+- `comparacao_final_geral.R` — comparação geral (Brasil + Europa, agrupados), sem distinção geográfica. --> Utilizada no TCC! 
 
 ### `03-dados-coleta-ncbi/`
-Scripts para consultar, via NCBI E-utilities, a data de coleta (`collection_date`) das sequências usadas.
+Scripts para vincular as datas com os genomas.
 
 - `datas_coleta_brasil_europa_amostra.R` — amostras de 23 sequências (Brasil e Europa).
 - `datas_coleta_franca.R` — amostra de 23 sequências da França.
 - `datas_coleta_europa_completa.R` — população completa da Europa (377 sequências).
 
 ### `04-rascunhos/`
-Versões anteriores, exploratórias, mantidas aqui por transparência/reprodutibilidade, mas substituídas pelas versões finais acima.
+Aqui algumas versões que acabaram não sendo utilizadas, mas que serviram de testes.
 
 - `rascunho_lstm_primeiras_tentativas.R`
 - `rascunho_redes_neurais_brasil.R`
 - `rascunho_redes_neurais_inicial.R`
 
-## Fonte dos dados
-
-Genomas completos de HPV-16, filtrados por região geográfica (Brasil, Europa, França), obtidos via NCBI Virus / NCBI E-utilities.
