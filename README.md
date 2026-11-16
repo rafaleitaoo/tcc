@@ -9,7 +9,7 @@ Este repositório contém apenas o código. Os dados (sequências FASTA do NCBI 
 ### `01-arvores-contexto/`
 Implementação e aplicação do Algoritmo Contexto a cada grupo geográfico, e as matrizes de transição estimadas a partir das árvores.
 
-- `arvore_contexto_brasil.R`, `arvore_contexto_europa.R`, `arvore_contexto_franca.R` — estimação da árvore de contexto (uma por genoma) em cada grupo.
+- `arvore_contexto_brasil.R`, `arvore_contexto_europa.R`, `arvore_contexto_franca.R` — estimação da árvore de contexto em cada grupo.
 - `matrizes_transicao.R` — cálculo das matrizes de transição médias por país.
 - `visualizar_matrizes.R` — visualização das matrizes já calculadas.
 - `comparacao_arvores_paises.R` — comparação das árvores estimadas entre Brasil, Europa e França.
